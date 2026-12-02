@@ -2,44 +2,26 @@
 layout: default
 title: "Why AI Has to Create Jobs—or Fail Spectacularly"
 image: /assets/cards/why-ai-has-to-create-jobs-or-fail-spectacularly.png
-description: "If AI doesn't create more jobs than it destroys and keep money flowing broadly, it will fail spectacularly—not technically, but socially."
+description: "Companies are hiring fewer young people in the jobs AI can do. Who will have the experience later?"
 date: 2025-09-12
 tags: [AI, Technology, Economics, Jobs, Society]
 ---
-Imagine graduating college in 2025 and finding that every entry-level job you're qualified for has been automated. The data entry positions? Gone. Basic customer service roles? Handled by chatbots. Junior coding tasks? AI writes better code than most humans. This isn't dystopian fiction—it's happening right now.
+People learn most jobs by doing the easy parts first. A new programmer fixes small bugs. A new lawyer reads through boxes of documents. No one hires them because this work is so valuable. They're hired partly because in five years they'll be able to do the rest.
 
-AI is systematically eliminating entry-level jobs—the traditional gateway into careers—and if it doesn't create new pathways for people to enter the workforce and progress economically, then the whole enterprise is going to look like a massive failure. Not a technical failure—the models will keep getting smarter—but a failure in the way that matters most: how it shapes society and economic mobility.
+AI is good at the easy parts. So it makes sense for each company, looking only at its own costs, to have AI do them and hire fewer beginners. If every company does this, there's a problem that no single company sees. In five years they'll all want people with experience, and nobody will have been getting any.
 
-## The Historical Pattern
+Is it actually happening? The best evidence I know comes from three economists at Stanford, who have been studying payroll records. In [August 2026](https://digitaleconomy.stanford.edu/news/canariesaug26/) they reported that among workers aged 22 to 25 in the jobs most exposed to AI, employment was about 19% below where it would be if it had kept pace with similar workers in less exposed jobs. A year earlier the gap had been 15%. Experienced workers showed no such gap. Most of the change came from companies hiring fewer young people, and little of it from firing.
 
-The Industrial Revolution wiped out manual labor jobs but created factories, railroads, and entire new industries. Computers automated paperwork but spawned software engineering, web design, and data analysis roles. The pattern is clear: big technology shifts displace workers in the short term, but they succeed when they generate net new opportunities. AI has to follow that script, or we're in trouble.
+The authors are careful about what this shows, and so should we be. They found no sign of widespread job losses. They call the patterns descriptive, which means that the numbers alone can't prove AI was the cause. Interest rates went up over the same period, and technology companies had hired a great many people during the pandemic. But the gap remained when the authors allowed for interest rates and left out technology companies, so neither of those explains it away. (An earlier version of this essay said that 14% of workers had already been displaced by AI. It gave no source, and the number doesn't fit what they found.)
 
-## The Entry-Level Crisis
+One detail in their work seems important. Where AI was used to do people's tasks for them, young workers' employment fell. Where it was used to help people do their tasks, employment was flat or rising, particularly among people with experience. That suggests the result depends partly on how companies choose to use it.
 
-AI is already automating routine tasks in manufacturing, data entry, customer service, and even some creative fields. Entry-level jobs are vanishing. Recent reports show that 14% of workers have already been displaced by AI, with the hit landing hardest on younger and mid-career folks in tech and creative sectors.
+The usual answer to all this is that it has happened before. Machines took over weaving and farming, and people found other work, most of it better. I think that's a good reason to expect that there will be jobs. It's less comforting if you ask who got them. The new jobs may go to different people in different places, years later. That doesn't help someone who is 23 now.
 
-But it's not inevitable doom. If done right, AI could free people up for more interesting roles—overseeing AI systems, designing ethical frameworks, or building entirely new businesses. The industry needs to invest in that transition: retraining programs, new skill development, and incentives for companies to create rather than just cut. Without it, we'll end up with widespread unemployment, with the gains going to shareholders while everyone else struggles.
+There's also a way this time could go better. A beginner with a good AI model can do things that used to take years to learn. A 23-year-old might start a small business that would once have needed a lawyer, an accountant and a programmer. If enough people do, then the bottom rung of the ladder may not matter so much. I haven't seen numbers that show it yet.
 
-## Economic Velocity Matters
+What could be done if it doesn't happen by itself? I can think of two things. Companies could treat beginners as an investment, as they would a factory, and hire some even when a model could do the work today. The difficulty is that a trained person can leave for a competitor, which is why each company would rather that others do the training. That's where governments usually come in, by paying for some of it.
 
-It's not just about jobs. AI has to make the economy hum more efficiently, getting money to flow faster and more broadly. Velocity of money matters: a stagnant economy where wealth piles up at the top kills growth. AI could supercharge this by optimizing supply chains, predicting trends, and enabling quicker, smarter transactions.
+If neither happens, I think AI will be seen as a failure, however clever the models are. Most people will judge it by whether their children could find a way to start.
 
-## The Inequality Trap
-
-The catch? Without careful design, AI will widen inequality. The benefits could flow mostly to those who own the tech or have the skills to use it, leaving others behind. We've seen this with previous tech waves: innovation drives growth, but if the spoils aren't shared, it leads to polarization.
-
-## The Stakes
-
-If AI flops on these fronts, the consequences are grim. Widespread job loss without replacements means lower consumer spending, which creates a vicious cycle—even AI companies suffer when markets shrink. Add in social unrest, strained governments, and a growing gap between haves and have-nots, and you have a recipe for trouble.
-
-## The Path Forward
-
-The AI industry can't just optimize for shareholder returns. It needs to build ecosystems that recirculate value—through open tools, education initiatives, or policies that distribute productivity gains. When companies think big with AI—using it to enhance rather than just automate—job creation can outpace displacement. If it does, AI could be the biggest boon since electricity. If not, it'll be remembered as the tech that promised the moon but delivered a crater.
-
-The choice is ours, but the clock is ticking.
-
----
-
-*If you're building something or navigating your own path, I'm always open to conversations: [zguo0525@berkeley.edu](mailto:zguo0525@berkeley.edu).*
-
-Liked this? Follow on X: [@Zhen4good](https://x.com/Zhen4good). Collaborations/advising: [zguo0525@berkeley.edu](mailto:zguo0525@berkeley.edu) • [LinkedIn](https://www.linkedin.com/in/gavin-guo-b764b6b4/)
+*Rewritten December 2026.*

@@ -1,93 +1,33 @@
 ---
 layout: default
-title: "Nobody Got Rich Owning the Grid"
+title: "Who Gets Rich Owning the Grid?"
 image: /assets/cards/intelligence-per-watt.png
-description: "When the headline metric becomes output per dollar, a technology has become a utility. Intelligence just did, and the money will go where it always goes: upstairs."
+description: "AI models are starting to be compared by price. If they become like electricity, much of the money may go to whoever builds on top of them."
 date: 2026-07-14
 tags: [AI, Strategy]
 ---
-Look at how AI models are compared now. The chart that gets passed around isn't a benchmark table. It's a plot of intelligence against cost.
+Suppose you have ten million tokens of work to do. In June 2026 the smartest model you could buy, by one [widely used index](https://artificialcuriositylabs.ai/posts/pareto-frontier-is-the-model-market-map/), was Claude Opus 4.8. It scored 61.4, and at a typical mix of input and output the work would have cost you about $109. Xiaomi's MiMo-V2.5-Pro scored 53.8. The same number of tokens would have cost $5.40.
 
-Two years ago a launch meant bar charts: MMLU, GPQA, SWE-bench, your model in a slightly darker color, two points ahead. Today the comparison that matters is [intelligence versus cost per task](https://x.com/ArtificialAnlys/status/2080384902571139386), and the question is whether a model sits on the **Pareto frontier**: the set of models that no other model beats on both axes. Cost is mostly electricity plus depreciation, so the race has moved from *how smart* to *how smart per dollar*, and underneath that, *how smart per watt*.
+Whether the extra seven or eight points are worth twenty times the price depends on what you're doing. If you're looking for a bug that three people have missed, they probably are. If you're sorting email, they probably aren't. The interesting thing is that we ask. A couple of years ago the question about a new model was how smart it was. Now it's how smart it is for the price, and people plot models on a chart with a cost axis.
 
-An industry only changes its headline metric when it has changed what it is. My argument is that intelligence is becoming a utility, and that the money will not go to the people who build it.
+Of the 351 models with prices on that chart, only 13 weren't beaten by some other model that was cheaper and at least as smart. A place among the 13 doesn't last long, either. On May 25 OpenAI had two of them. Eight days later it had none, though its models hadn't got any worse. Others had got better or cheaper around them.
 
----
+Electricity is bought this way. People ask what it costs and whether it's reliable, and hardly anyone asks whose it is.
 
-## The rule
+If AI models become like electricity, who makes the money? When I look at earlier cases, a lot of it went to people who used the cheap thing to make something else. Telephone and cable companies spent enormous sums laying fiber. Netflix and YouTube were built on top of it, and those are the names people remember. Electricity made the radio and the refrigerator possible, and you could build a fine business on either without owning a power plant.
 
-Electricity went through this first. The 1880s were spectacle: arc lamps, world's fairs, Edison electrocuting an elephant to scare people off alternating current. Then the spectacle wore off and electricity became cents per kilowatt-hour.
+It's easy to push this too far. Samuel Insull got rich from electric utilities, before his companies collapsed in the Depression. And there are counterexamples that are harder to wave away. Nvidia sells an input, and it's one of the most valuable companies in the world. Amazon rents computers by the hour, about as plain a commodity as you could think of, and for years that business has earned a large share of the company's operating profit.
 
-Chips did it a century later. In the 1990s the fight was clock speed, printed on the box, bigger number wins. Then mobile arrived, batteries became the constraint, and the metric became performance per watt. Nobody puts megahertz on a billboard anymore.
+What seems to matter is whether customers can switch. It takes years to design a chip as good as Nvidia's and to get people to rewrite their software for it. Moving a company off Amazon's cloud is a miserable project. If you're a utility with the only wires on the street, customers can't switch either, but then the government sets your prices.
 
-Both stories show the same rule. When a technology's defining metric becomes **output per unit of cost**, the technology is confessing what it has become: an input, a commodity, a utility. Not a marvel, an ingredient, priced like one.
+Switching between models is easier than any of these, at least for now. Often you change one line in a configuration file. And labs learn quickly from one another. That's why I expect the price of a given level of intelligence to keep falling toward what it costs to run.
 
----
+It doesn't follow that the labs will do badly. The best model may keep its price because some work is so valuable that people will always pay for a little more. Or the labs may find ways to make switching harder, by remembering things about you, or by selling the finished product instead of the tokens. Some seem to be trying that. If it works, they'll be both the power company and the maker of the refrigerator.
 
-## Intelligence has made the confession
+What kind of product will keep its margin? My guess is things people like for reasons that are hard to score. If a model does your taxes correctly, you don't care which model it was, so you'll take the cheapest one that gets them right. A character you enjoy talking to or a game you want to go back to is different. You can't replace it with one that scores the same on a test, because there is no test.
 
-The frontier chart is where you can see it. Artificial Analysis recently posted one with three models on the line. Anthropic's Fable 5 led the index at 60 and cost $2.75 a task. xAI's Grok 4.5 scored 54 at $0.31, about 9x cheaper. DeepSeek V4 Flash scored 44 at $0.04, about 69x cheaper than Fable. Six points of intelligence cost nine times as much. That's a price curve, and a price curve is what a utility has.
+The evidence for this is weak. I looked for revenue numbers that separated useful AI products from entertaining ones, and didn't find any. There's plenty of useful software with excellent margins, usually because people's work is stored in it. What would change my mind is a few years of data showing that AI products for work keep their prices and AI entertainment doesn't.
 
-Three things about this chart matter for the argument.
+The other way I could be wrong is if one lab gets so far ahead that the others can't follow. Then there's no price competition and none of this applies. I can't rule it out, but nothing on that chart looks like it yet. Between May 25 and June 2 even the top model changed, from one of OpenAI's to one of Anthropic's.
 
-**It moves fast.** Arena.ai [reported](https://x.com/arena/status/2057486887938646370) that GPT-4-level quality now costs roughly 500x less than in 2023: about $50 per million tokens then, about $0.10 now. It also found that models under $0.20 per million tokens trailed the leader by about 350 Arena points in 2023 and by about 60 today. The cheap end didn't only get cheaper. It caught up.
-
-**Nobody holds a place on it.** One [June snapshot](https://artificialcuriositylabs.ai/posts/pareto-frontier-is-the-model-market-map/) of Artificial Analysis data had 13 of 351 priced models on the frontier. Alibaba held five slots, Xiaomi three, Google two, Anthropic one, OpenAI none. A week earlier the line held 15 models, and one lab's 64% price cut pushed a rival off it. A position that a price cut can take away isn't a position. It's a rental.
-
-**Everything off the line is dead weight.** About 96% of the priced models in that snapshot were beaten by something cheaper and at least as smart. In a market with a frontier, being second-best at the same price is the same as not existing.
-
-The frontier is what a commodity market looks like when you draw it: one axis for quality, one for cost, and a line that every competitor is pushed toward.
-
----
-
-## Why the labs did this to themselves
-
-They had no choice. Every trick discovered at the frontier leaks downmarket within months, distilled, open-weighted or replicated. A lead that used to last a year now lasts a quarter. When your product is interchangeable with a rival's, and the rival's marginal cost is the same electrons through the same silicon, price doesn't drift toward value. It falls toward cost.
-
-That isn't a strategic failure. It's what competition does to anything that can be measured. And intelligence, as the industry defines it, can be measured. Anything with a benchmark can be matched, and anything that can be matched gets competed down to cost. The benchmark culture the labs built to prove their lead is the same machinery that makes the lead temporary.
-
-So the labs are spending enormous sums on what is, structurally, a grid. And nobody got rich owning a grid. Electric utilities keep civilization running and pay out like bonds. The grid electrified everything and enriched almost no one who built it.
-
----
-
-## Where the money went
-
-Electricity's fortunes went upstairs: radio, Hollywood, refrigerators sold as status objects, Times Square, amusement parks strung with light bulbs. The winners took a cheap, abundant, boring input and turned it into something people *wanted*, which mostly meant entertainment, comfort and glamour.
-
-Telecom ran the same script a century later. Carriers spent fortunes on fiber and spectrum and became pipes. Netflix, YouTube, TikTok and mobile games, the trivial things riding the pipes, took the value. The pipe delivers bits at cost. The show on top charges whatever attention will bear.
-
-It offends the engineer in me, but the pattern doesn't care. The layer that touches human desire keeps the margin. The layer that delivers the electrons earns cost plus a thank-you.
-
----
-
-## Why intelligence will follow
-
-The instinct is to resist this. A trillion dollars of AI infrastructure surely pays for itself in cured diseases, written code and automated companies, utility in the noble sense.
-
-Some of it will. But look at how each layer gets priced.
-
-**Usefulness saturates.** A model that files your taxes correctly is worth the price of the *cheapest* competent model that files your taxes correctly, and next quarter there's a cheaper one. Correct is correct. Utility has a spec, the spec has a benchmark, and we know what happens to things with benchmarks.
-
-**Delight doesn't.** It was never graded against a spec, and it isn't on the frontier chart at all. The chart has two axes, and both are things you can measure. What brings people back is graded against their attention: an image of you and your friends before you finish describing it, a companion that remembers what you said at 1 a.m., a character, a game, a feed. There's no eval for wanting more.
-
-I can't prove this with revenue data yet. I looked for a clean split between productivity and entertainment AI apps and didn't find one. What I can point to is that the frontier chart can't see the layer where, by the pattern above, the margin should go. The labs seem to read it the same way, which is why so many of them are building consumer products while the model underneath gets cheaper.
-
----
-
-## Two objections
-
-**The frontier prices tokens, but people live with results.** A cheap model that thinks longer, retries more or needs more human correction can be [cheap on the price page and expensive in the workflow](https://x.com/ollobrains/status/2072141362435408301). The snapshot also leaves out coding quality, reliability and latency. That makes the frontier a rough map, not a false one. The slope is still steep, and still falling.
-
-**Winner-take-all.** Some lab crosses into recursive self-improvement, capability stays scarce, the grid owner becomes the everything-company, and none of this history applies. Maybe. But the visible dynamics point the other way. Leads compress. Distillation leaks. And the binding constraint at the frontier is energy: the same physics, available to every competitor at the same price per joule. Permanent scarcity of intelligence is a bet against everything currently observable.
-
----
-
-## What follows
-
-The datacenters are the grid: necessary, colossal and headed for utility returns. The scarce things are the ones capex can't buy: distribution, attention, taste.
-
-Intelligence will be sold by the joule. Joy will be sold at whatever the market will bear.
-
----
-
-*zguo0525@berkeley.edu · [@Zhen4good](https://x.com/Zhen4good)*
+*Rewritten December 2026; first published as "Nobody Got Rich Owning the Grid."*

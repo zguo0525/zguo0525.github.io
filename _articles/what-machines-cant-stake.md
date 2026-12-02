@@ -2,82 +2,28 @@
 layout: default
 title: "What Machines Can't Stake"
 image: /assets/cards/what-machines-cant-stake.png
-description: "Machines calculate. Humans commit. The gap is not intelligence — it is what you are willing to wager once the evidence runs out."
+description: "Some choices have to be made before you can know if they're right. What would it mean for a machine to make one?"
 date: 2026-05-15
 tags: [AI, philosophy, agency, commitment]
 ---
-A language model never decides. It calculates.
+Some decisions can't wait until you have enough evidence. You can't know, when you marry someone, what they'll be like in twenty years. You can't know whether a company will work before you start it. If you wait until you're sure, you'll never do it.
 
-Asked for the next token, it computes a probability over everything it has seen and samples one. That sounds like a small distinction. It is the line between everything machines can do and everything humans are for.
+William James pointed out something odd about decisions of this kind: choosing can help make the choice turn out right. If you treat a friendship as something worth keeping, you act in ways that make it so. Someone who waited for proof that the friendship would last would probably never have one.
 
----
+Can a machine decide anything in this sense? The quickest argument that it can't is that a language model only calculates what comes next. I do think there's a difference between what models do and what people do in these cases, but that argument doesn't show it. A brain is made of cells that follow the laws of chemistry, and you could say of any person that all they do is fire neurons. It would be true, and it wouldn't tell you whether they can keep a promise.
 
-## The circle keeps shrinking
+So where is the difference, if there is one? It isn't that models need complete information. Ask one whether a young company is likely to succeed and it will give you a sensible answer.
 
-Deep Blue beat Kasparov. AlphaGo beat Lee Sedol. GPT-4 passes the bar. Each milestone follows the same script: another domain that "required intuition" turns out to require only enough data and enough compute.
+I think it's that the person has a stake in it, which just means something to lose. If you start a company and it fails, you've lost years you could have spent on something else. When a model advises you to start it, nothing happens to the model either way. This is why you feel differently about advice from a friend who has put money into the thing they're recommending.
 
-So the temptation is to draw a shrinking circle around what is still ours. Consciousness. Creativity. Empathy. Pick your favorite, watch a model do a passable version of it next year, and shrink the circle again.
+The hardest objection is that we could give an agent something to lose. It could have a budget, and whatever it spent on one project couldn't be spent on another, and when the budget was gone it would be turned off. I build agents for a living, and nothing about that would be hard to build. Would it then be deciding in the way a founder does? You could answer that the agent doesn't care whether it's turned off. But then the difference is caring, and no one knows how to test for that.
 
-We are drawing the wrong shape.
+There is a part I could test. People stay with a choice after the first reasons for it have gone. A couple who married because they liked the same music may find at forty that they don't anymore, and that isn't usually the end of the marriage. They stay because they said they would. Today's agents mostly aren't like this. Give one a new instruction and it follows the new instruction. If someone argues well enough that its plan is wrong, it will often agree.
 
-The thing machines cannot do is not a *capability*. It is a *stake*: binding yourself to an outcome you cannot verify. Marrying someone. Starting a company. Believing a paper is worth writing before anyone agrees. Voting. Praying. Choosing.
+That's mostly what we want. No one needs a scheduling agent that's devoted to last week's calendar. But some work needs the opposite. A scientist may have to spend years on an idea that her colleagues doubt, and from outside it can be hard to tell that kind of persistence from stubbornness.
 
-Pattern completion does not bind. It outputs and moves on.
+What would count as evidence that an agent could do it? It would have to take on a goal, keep to it at a real cost through objections it couldn't completely answer, and give it up when the evidence turned out to be bad. It would have to do this for many goals, without having been told when to hold on and when to let go. I haven't seen that, and I don't expect to, though I could be wrong.
 
----
+Even then there would be decisions to keep for ourselves. When a decision depends on caring how it turns out, it should belong to the people who have to live with it.
 
-## A stake is a wager without the evidence
-
-When you commit to something real, you cannot have the relevant information. You do not know who your partner will be in twenty years. You do not know whether the company will work. You have not yet met the obstacles that will test whether you keep going.
-
-You commit anyway. You treat something as certain, knowing it is not.
-
-William James called this "the will to believe." Not self-deception — practical necessity. When the evidence is genuinely ambiguous and the choice itself helps determine the outcome, waiting for certainty is choosing never to act. The skeptic who refuses to believe until all the facts are in never takes part in creating the facts.
-
-A model can output a recommendation at 73% confidence. It cannot answer *should I marry this person*. Not because it lacks data, but because the question presupposes a stake the system does not have. You cannot wager what you do not own.
-
----
-
-## Creativity begins where certainty ends
-
-Here is the part that surprises people: human creativity does not merely tolerate uncertainty. It lives there.
-
-Einstein published special relativity while the Michelson–Morley result was still contested. Barbara McClintock's jumping genes were dismissed for thirty years. Every paradigm shift in science is somebody believing the answer before the evidence justifies the belief.
-
-Art works the same way. The novelist does not know how the book ends. The painter does not know whether the next stroke ruins it. They continue, guided by something that is neither logic nor randomness: a cultivated trust in their own judgment that no training data can replace, because the training data does not exist yet.
-
-A diffusion model produces an image by denoising a random seed. It does not struggle. It does not wake at 3 AM convinced the project is worthless and return to it anyway. The machine outputs. The human endures.
-
----
-
-## Agents compute; they do not wager
-
-I build agents for a living, so this is not abstract for me. It is the question I sit with every time I wire one up.
-
-When you give an LLM "agency," what you have actually given it is a longer chain of pattern completions. The model picks a next action the way it picks a next token: by sampling from a distribution. Lengthen the horizon, add tools, give it memory, let it reflect, and it gets more capable, sometimes dramatically. But at each step it is still computing what the data would predict. It is not staking anything on the answer.
-
-That is fine for most of what agents are good for: scheduling, retrieval, code generation, research. Domains where the right answer is recoverable from prior cases.
-
-It breaks at the edges where humans actually live. The agent will not start a company. It will not decide, at the cost of its own continuation, that a project is worth doing anyway. It will not refuse a profitable instruction because it violates a principle it cannot prove. It can imitate all of these. It cannot wager.
-
-Scaling will not close that gap. Scaling makes the imitation better. The wager is a different category.
-
----
-
-## The loop stays open
-
-I should end with a tidy conclusion. That would betray the thesis.
-
-I do not know whether this argument is correct. Maybe future systems will surprise us: some mechanism we have not imagined, indistinguishable from commitment, arising not from better simulation but from a change of substrate we cannot yet see. Maybe the line I am drawing is an artifact of 2026's architectures, not a boundary.
-
-Or maybe the line is sharper than I have suggested. Maybe there are souls, or sparks, or something else that keeps the gap open no matter what we build.
-
-I do not have the answer. And yet here I am, staking my credibility on a view that may be wrong and sending it into a world that may not agree.
-
-That is not a failure of rigor. It is the move this essay is about. Building cathedrals we will not see finished. Planting trees we will not sit under. Believing before the evidence is enough.
-
-The machine outputs its words and stops. The human wonders whether they were the right ones, and begins again.
-
----
-
-*If you're working on agents or care about this question: zguo0525@berkeley.edu · [@Zhen4good](https://x.com/Zhen4good)*
+*Rewritten December 2026.*

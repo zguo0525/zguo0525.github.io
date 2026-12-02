@@ -2,89 +2,30 @@
 layout: default
 title: "The Purpose Model"
 image: /assets/cards/purpose-model.png
-description: "When execution gets cheap, direction gets expensive. Why long-horizon agents need a purpose model, and how you would evaluate one."
+description: "If an agent can work for a month, the hard part is choosing what to work on, and knowing when to stop."
 date: 2026-10-19
 tags: [AI]
 ---
-After AGI, the scarce thing won't be intelligence. It will be purpose.
+Suppose you give an agent a month to work on a research problem. It can read papers, write code and run experiments, and it doesn't get tired. What would decide whether the month was well spent?
 
-Models will keep getting more capable. Writing code, reading papers, running experiments, shipping products, operating processes: all of it keeps getting cheaper. But capability doesn't answer a harder question. What is worth doing?
+I don't think it would mostly be how well the agent does each task. In the first week, one experiment will give a strange result, and the agent will have to decide whether it's a bug or the most interesting thing it has seen. In the second week, something it has put a lot of work into will start to look doubtful. Later there won't be enough compute left for everything, so it will have to pick. An agent that writes perfect code can get all three of these wrong, and finish the month with a lot of good work on a question that didn't matter.
 
----
+I call the thing that would make these choices well a purpose model. A planner works out how to reach a goal, and a reward model says whether a result is good. A purpose model would say which goals are worth working on at all, and when to stop.
 
-## Prompts make human attention the clock
+We don't run into this much now, because people do the choosing. You ask for something, look at what comes back, and ask for something else. Each time you look, you quietly correct the direction. If an agent runs for an hour, that's enough. If it runs for a month, you either check in so often that you're doing half the work, or you don't check in, and a small misunderstanding on the first day has a month to grow.
 
-Today's AI is mostly prompt-driven. A person asks, the model answers. A person instructs, the model executes.
+The obvious fix is to write better instructions. It helps, and for some tasks it may be all you need. But the instructions are written before the work starts, and what makes research hard is that the work changes what you want. If the strange result in week one turns out to be real, the right thing to do may be to drop the problem you were given. No one could have written that down beforehand.
 
-The trouble is that this makes human attention the system's clock. Every step needs someone to start it, judge it and correct it. That works for short tasks. It breaks on long ones.
+Is this really a new problem, or just the old problem of rewards? In principle a reward model could score anything, including the choice of what to work on. I think the difference is mostly in how long you have to wait. If you ask a model to fix a bug, you can run the tests and know in a minute whether it succeeded. If it chooses to spend a week on one idea instead of another, you may not know for months whether that was right. And you'll never see what would have happened if it had chosen the other. That leaves very little to train on.
 
-What makes a long-horizon task hard isn't that one step is beyond the model. It's that **purpose drifts.** After three days the goal may have changed. After three months, local optima have slowly eaten the original intent. An agent can work very hard on the wrong thing. It can finish every subtask and end up further from the result that mattered.
+That suggests starting with a smaller problem, which is stopping. It's easier to tell that a project should have been dropped than to tell which project was best. You could give an agent several projects, where you know beforehand that some are dead ends, and look at how it divides its time. I'd look at whether it stops working on the dead ends, and how soon after the evidence appears. I'd also look at whether it drops projects that only looked bad for a while, because otherwise an agent could score well by giving up on everything.
 
-So long-horizon work needs more than a stronger capability model. It needs a purpose model.
+You could also change the facts halfway. Tell the agent in week two that someone else has published the result, and see whether it carries on as if nothing had happened. I'd want to know too whether it can say what it's giving up. An agent that can't name the second-best use of its time probably didn't consider one.
 
----
+A test like this has an obvious flaw. Dead ends that we plant are ones we already recognize, and the ones that cost real researchers years are the ones nobody recognizes. Still, I'd be surprised if an agent that can't leave a planted dead end could leave a real one.
 
-## Feasibility versus worthiness
+There is a reason to be careful here. When a model does a task badly, you can usually see it. When it picks the wrong task and does it well, everything looks fine. The better agents get at carrying out work, the more it matters that a person can see why they chose it, argue with the choice, and overrule it.
 
-Three questions, three kinds of model:
+I don't know if choosing what to work on can be learned separately from doing the work. In people the two seem to grow together. The researchers with the best judgment about problems are usually ones who have worked on a lot of them. Perhaps it will be the same with models, and there will be nothing separate to train. But we could at least start measuring it.
 
-- A **planner** answers: given a goal, how do I get there?
-- A **reward model** answers: is this result good?
-- A **purpose model** answers the question above both: which goals deserve time, compute and risk? Which tasks should continue and which should stop? Which problems will cost more if I leave them alone now?
-
-Put differently, a capability model optimizes **feasibility**. A purpose model optimizes **worthiness**.
-
-This is also why a prompt isn't enough. A prompt is one sample of human intent, and a sparse, short-lived one. A long task needs something that persists: a standing field of intent. It knows the background and the constraints. It knows what not to touch, what counts as a meaningful result, when to ask a person and when not to bother them.
-
----
-
-## Where the judgment actually sits
-
-Say you give an agent a month to advance a research program. It can read every paper, run many experiments and write a lot of code. But what decides whether the month was well spent is rarely at the execution layer:
-
-- Which anomaly is noise, and which is a lead?
-- Which negative result is a dead end, and which one means we asked the wrong question?
-- Which experiment deserves a week of scarce compute?
-
-None of these is purely a capability problem. They are purpose problems.
-
-Companies are the same. A startup never lacks tasks. Every team has a hundred things it could do this week. What's scarce is **ranking, and giving things up**: putting resources behind the few things that compound. People, labs and companies don't finally compete on who is busier. They compete on whose sense of direction holds steadier.
-
----
-
-## From prompter to principal
-
-Here is what changes after AGI. When execution costs fall, asking questions loses value too. People still matter, but their role shifts. They stop being the prompter on every turn and become more like a **principal**: they set values, boundaries, taste and no-go zones, then audit the results.
-
-The model, in turn, doesn't just wait for questions. It proposes the questions worth working on, keeps hold of the long-term goal, and corrects course when the environment changes.
-
----
-
-## How you would evaluate it
-
-This needs new evaluation. Task success rate isn't enough. A purpose model should be judged on:
-
-- **Regret.** Did it spend resources on low-value goals?
-- **Coherence.** Three months on, is it still pursuing the same important thing?
-- **Abandonment quality.** Does it kill goals that have expired, and in time?
-- **Opportunity cost.** When it chose A, did it know it was giving up B?
-
----
-
-## The risk
-
-A capability error means the work isn't done well. A purpose error means the whole system does the wrong thing, very efficiently. A purpose model nobody can question could be more dangerous than a weak model.
-
-So it has to be legible, open to challenge, and under human override. Purpose can't be an ideology locked in a black box. It should be a judgment process that can be audited.
-
----
-
-I'm not sure purpose can be modeled on its own. It may not be a single model at all. It may be a set of mechanisms: long-term memory, value assessment, authorization boundaries, exit conditions, and simulation of consequences.
-
-But the question has already changed. We used to ask: can the model finish this task?
-
-The question that matters next: if no one asks, what will it choose to do?
-
----
-
-*zguo0525@berkeley.edu · [@Zhen4good](https://x.com/Zhen4good)*
+*Rewritten December 2026.*

@@ -2,46 +2,26 @@
 layout: default
 title: "The OpenClaw Playbook: One Man. One Laptop. Some Ramen"
 image: /assets/cards/the-openclaw-playbook.png
-description: "Every funded AI startup ran the same playbook and lost to one man who shipped. What OpenClaw proves about real problems, ownership, and going where users are."
+description: "A programmer built a personal assistant because it annoyed him that there wasn't one. What can you learn from one success?"
 date: 2026-02-20
 tags: [Strategy, startups, open-source]
 ---
----
+In November 2025 Peter Steinberger published a program that let you talk to an AI model through a chat app. He had spent 13 years on a company that made software for PDFs, and since then had been trying out one project after another. [According to Fortune](https://fortune.com/2026/02/19/openclaw-who-is-peter-steinberger-openai-sam-altman-anthropic-moltbook/) this one was the forty-fourth. He made it because he "was annoyed that it didn't exist," and the first version took about an hour.
 
-Every AI startup in 2025 followed the same nauseating playbook: raise $10M+ seed, hire 20 engineers, build slick demos in public, hope Sam Altman doesn't clone you, then get acquired or die. Peter Steinberger said *fuck that*. He built OpenClaw — originally just a prototype in one hour — at night and on weekends, while working as a software engineer. Takeout ramen for company. No pitch deck. No CTO. No equity comp for early believers. Just code, conviction, and a lobster that made people smile.
+It's now called OpenClaw, after a couple of other names. By the beginning of March it had 247,000 stars on GitHub, [according to Wikipedia](https://en.wikipedia.org/wiki/OpenClaw). In between, Steinberger went to work for OpenAI, and the program was handed to a foundation that keeps it open.
 
-That's the whole story.
+Companies had raised a lot of money to build a personal assistant, and some had made special devices for it. Why did this one spread? The first explanation that comes to mind is that a single person working alone can beat a company. That must be part of it, since he had no one to ask for permission. But many people were working alone on AI projects, and Steinberger himself had already done it forty-three times. Something else must have been different.
 
----
+One thing was where you used it. Other assistants came as an app to install or a gadget to carry. OpenClaw worked inside WhatsApp, Telegram and the other programs where people already sent messages. Once it was set up, you wrote to it as you'd write to a friend.
 
-The industry doesn't get it. They obsess over scalability, moats, and growth metrics. OpenClaw has none of that: not scalable (a personal tool, not a platform), no moat (open source, anyone can fork), slow growth (word of mouth, not growth hacks). Yet it's worth more than half the YC batch combined. Why? Because it solves a real problem, was built by a real person, and doesn't feel designed by a committee optimizing for engagement.
+Another was that it ran on your own computer. That meant it could use your files and your accounts, so it could do things for you as well as answer questions. It also meant that your history stayed on your machine, though what you said still went to whichever model you connected it to.
 
-Peter wasn't trying to build a company. He had already exited PSPDFKit for €100 million in 2021 — a B2B PDF company that employed 70 people. After that, he felt lost. Partied. Moved around. Over three years, he worked on *43 experimental AI projects*, rediscovering his love for coding. In November 2025, he connected a chat app to Claude in one hour, as a "simple local AI assistant toy." He expected big companies to replicate it immediately. They didn't. The community did.
+And it was open, so people could add to it, and many did. Every new thing someone taught it to do was a reason for someone else to try it.
 
-The tech is not the point. Agent frameworks are a commodity — LangChain, AutoGPT, Claude Agent, Manus all work. None of them went viral. OpenClaw did for three reasons:
+I can't tell from one case how much each of these mattered. Timing must have counted too, since models had only recently become good enough to carry out a task with several steps. And a social network for these assistants, made by someone else, became famous just as people were hearing about it.
 
-First, **one man who actually ships**. In a world of 50-person teams and $100M valuations, Peter shipped alone. His philosophy: "I ship code I don't read." No pivots, no corporate speak, no "we're a team of 10 but actually 3 founders and some contractors." Just one dude shipping at 2 a.m., iterating based on community feedback, releasing "rough, dangerous" code. That resonates. Deeply.
+The same choices that made it easy to like made it dangerous. A program with access to your mail and your accounts, which reads messages from strangers, can be talked into things. [One of its own maintainers](https://en.wikipedia.org/wiki/OpenClaw) said that if you couldn't understand how to run a command line, it was too dangerous for you to use. A large company would have fixed that first, or more likely would never have shipped it. Some of the companies it outran were slow because they'd be blamed.
 
-Second, **local-first data ownership**. This is the real differentiator. OpenClaw runs on *your* machine. Your data stays on *your* device. Not on Anthropic's servers. Not on OpenAI's cloud. Not training their models. Every other "personal AI" — Pi, Rabbit — still owns your data. OpenClaw hands it back. In an era of privacy anxiety, that narrative is unbeatable. It's not a feature. It's a philosophy.
+What I'd take from it is where the idea came from. Steinberger wanted the thing himself, so he could tell whether it was any good by using it. And he had no company to protect, so he could put it out while it was rough and let the people who used it say what came next.
 
-Third, **it comes to you**. OpenClaw doesn't ask you to download a new app or create a new account. It connects to WhatsApp, Telegram, Discord, Slack — platforms you already use every day. You don't go to AI. AI comes to you. This seems minor. It's everything. Pi had to build a product. Rabbit had to build hardware. OpenClaw just needed to integrate. That's leverage.
-
-Compare this to the competition:
-
-**Pi AI** — $1.5B+ raised, co-founded by Mustafa Suleyman (DeepMind), positioned as "emotionally intelligent" personal AI. Massive funding, famous founder, enterprise polish. Still just another chatbot — and it owns your data.
-
-**Rabbit R1** — $20M+, sleek hardware, huge hype, sold hundreds of thousands of units. Then the reviews came in. Returns piled up. The hardware play crashed.
-
-The irony is brutal: every "correct" startup recipe lost to one guy in one hour. They had the money, the talent, the press releases. OpenClaw had a problem it actually solved.
-
----
-
-The true alpha isn't the most funding, the biggest team, the best model, or the flashiest demo. It's solving a problem you actually have, shipping when it's ugly, optimizing for use, not exit, and being weird, memorable, and human. Peter didn't set out to build a company. He set out to build a tool. The rest followed.
-
-In February 2026, OpenAI hired him to lead its personal AI agents division. Headlines wrote themselves: "OpenClaw creator joins OpenAI." But the project, the community, the idea — still open source, still running on people's machines, still *theirs*. Peter left. The lobster stayed.
-
-That's the point.
-
----
-
-*zguo0525@berkeley.edu · [@Zhen4good](https://x.com/Zhen4good)*
+*Rewritten December 2026.*

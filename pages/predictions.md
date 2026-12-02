@@ -21,9 +21,9 @@ I update the **Status** column as evidence comes in. Resolved predictions keep t
 | ID | Essay | Resolve by | Status |
 |---|---|---|---|
 | P1 | [Agent Topology Follows Task, Not Template](../articles/agent-topology-manifesto.html) | 2029-Q1 | <span class="status status-open">Open</span> |
-| P2 | [The $100B Monologue](../articles/the-100b-monologue.html) | 2029-Q1 | <span class="status status-open">Open</span> |
-| P3 | [Why AI Has to Create Jobs](../articles/why-ai-has-to-create-jobs-or-fail-spectacularly.html) | 2029-12-31 | <span class="status status-open">Open</span> |
-| P4 | [The OpenClaw Playbook](../articles/the-openclaw-playbook.html) | 2027-12-31 | <span class="status status-open">Open</span> |
+| P2 | [The Monologue](../articles/the-100b-monologue.html) | 2029-Q1 | <span class="status status-open">Open</span> |
+| P3 | [Why AI Has to Create Jobs—or Fail Spectacularly](../articles/why-ai-has-to-create-jobs-or-fail-spectacularly.html) | 2029-12-31 | <span class="status status-open">Open</span> |
+| P4 | [The OpenClaw Playbook: One Man. One Laptop. Some Ramen](../articles/the-openclaw-playbook.html) | 2027-12-31 | <span class="status status-open">Open</span> |
 
 Status legend: **Open** (waiting), **Right** (resolved correctly), **Wrong** (resolved against), **Partial** (mixed), **Voided** (premise invalidated).
 
@@ -49,7 +49,7 @@ Status legend: **Open** (waiting), **Right** (resolved correctly), **Wrong** (re
 
 ## P2 — Latent reasoning will displace the visible monologue
 
-**Source essay**: [The $100B Monologue](../articles/the-100b-monologue.html) (February 2026)<br>
+**Source essay**: [The Monologue](../articles/the-100b-monologue.html) (February 2026)<br>
 **Written**: 2026-02<br>
 **Resolve by**: 2029-Q1<br>
 **Status**: Open
@@ -85,7 +85,7 @@ Status legend: **Open** (waiting), **Right** (resolved correctly), **Wrong** (re
 
 ## P4 — Personal AI gets won by indie / open source, not VC
 
-**Source essay**: [The OpenClaw Playbook](../articles/the-openclaw-playbook.html) (February 2026)<br>
+**Source essay**: [The OpenClaw Playbook: One Man. One Laptop. Some Ramen](../articles/the-openclaw-playbook.html) (February 2026)<br>
 **Written**: 2026-02<br>
 **Resolve by**: 2027-12-31<br>
 **Status**: Open

@@ -2,76 +2,28 @@
 layout: default
 title: "Agent Topology Follows Task, Not Template"
 image: /assets/cards/agent-topology-manifesto.png
-description: "Org-chart agent systems import human coordination limits into machines that don't have them. Let the task emit the graph instead."
+description: "Some tasks go better with many agents and some go worse. The shape should come from the task."
 date: 2026-04-19
 tags: [AI, LLM, multi-agent, architecture, topology]
 ---
-Everyone is building org-chart agents, and the org chart is the bug.
+One way to build a system of AI agents is to copy a company. There's a manager agent that makes a plan, some worker agents that carry it out, and a critic that checks the work. It's an appealing design, partly because we already know how to draw it.
 
-Planner → Executor → Critic. Manager → Worker → Validator. Trees of LLMs wired into patterns that look suspiciously like the company structure on a whiteboard.
+The trouble is that you usually choose the drawing before you know what the task is. Then every task gets the same one. The arrangement of agents is usually called the topology, and I think it should follow from the task.
 
-It feels right because it mirrors how *we* organize. But humans invented hierarchy to compensate for being human: slow sequential thinking, limited bandwidth, memory that doesn't transfer between heads. Machines have none of these constraints. Wire LLMs into a fixed hierarchy and you aren't solving a coordination problem—you're importing one.
+Imagine asking such a system to compare the finances of three companies. You can give one company to each worker, and they can read the reports at the same time without needing to know what the others find. At the end someone puts the numbers side by side. The company drawing suits this very well.
 
-The 2025–2026 papers have been converging on this conclusion from different angles. Once you see the pattern, it is hard to unsee.
+Now ask the same system to plan a trip where each flight depends on the last, the hotel has to be near wherever you land, and the whole thing has to come in under budget. If you split this among three workers, each one has to guess what the others will decide. The first picks a flight that makes the second one's hotel impossible. They send messages back and forth to fix it, and spend their effort on the messages. One agent holding the whole plan in mind would do better.
 
----
+Researchers found something like this when they measured it. [Kim and others](https://arxiv.org/abs/2512.08296) tried a single agent and four ways of organizing several, on six kinds of task. On a financial reasoning task that could be divided up, the best arrangement did 81% better than one agent. On a planning task where each step depends on the one before, every arrangement of several agents did worse than one, by 39% to 70%.
 
-## The evidence: fixed shapes plateau
+The paper also shows what the manager is good for. With agents working independently and no one checking, errors were amplified about 17 times. With a central agent checking the work, the figure was 4.4. (An earlier version of this essay gave only the first number, as evidence against managers, which was misleading.)
 
-The empirical record keeps saying the same thing.
+Could you have the system choose the shape? You could show a model the task and the agents available, and ask it how to arrange them before starting. If the task divides into independent parts, it would run them at once. If each part depends on the last, it would use one agent. If the work needs checking, it would add a checker. There's some evidence that choosing helps. [Shen and others](https://arxiv.org/abs/2505.23352) built a method that picks the connections between agents for each question, and its accuracy averaged 91.4% on six benchmarks. The best fixed arrangement they tried averaged 85.5%. Those were mostly question-answering and math tests, though, and I wouldn't assume that the same gap holds for work that takes all day.
 
-[MacNet (ICLR 2025)](https://arxiv.org/abs/2406.07155) scaled to a thousand agents and found that irregular topologies beat regular ones—chains, stars, and trees plateaued early. [Kim et al. (2025)](https://arxiv.org/abs/2512.08296) measured **17× error amplification** in uncoordinated groups, with performance swinging ±80% on architecture alone.
+There are good reasons to keep a fixed arrangement. If you do the same kind of task thousands of times, you can find the best shape once and stop thinking about it. A fixed system is also easier to debug, because it fails in the same places. And a model that picks the arrangement can pick badly, in which case you've added a step and made things worse.
 
-[Graph of Thoughts (AAAI 2024)](https://arxiv.org/abs/2308.09687) delivered a **62% quality improvement** over Tree of Thoughts at **31% lower cost**. [Shen et al. (EMNLP 2025)](https://arxiv.org/abs/2505.23352) showed query-adaptive topologies reaching **91.38%** on MMLU and GSM8K, beating every fixed shape.
+Even when the model chooses, people still have most of the design to do. They decide which agents exist, what each is allowed to do, how much the whole thing may spend, and what must be checked by a person. One of the choices should be to use a single agent, since for a good many tasks that's the right answer.
 
-The field's own trajectory—Chain of Thought → Tree of Thoughts → Graph of Thoughts—points the same way. The next step isn't another fixed structure. It's **no fixed structure at all**.
+That suggests a way to start. Begin with a single agent and write down where it fails. If it fails because there's too much to read at once, split the reading. If it fails because it doesn't notice its own mistakes, add a checker. Each piece would then be there for a reason you could name, and you'd know when to take it out.
 
----
-
-## The shift: topology as output
-
-Here's the move: topology stops being an input to the system and becomes an output of it.
-
-Static systems hardcode human assumptions about how agents should interact; dynamic systems let the task dictate the shape. A cheap LLM call—$0.001, 200ms—reads the problem and emits the graph: which models to call, in what order, with what parallelism, with back-edges where needed.
-
-```python
-# Human designs topology
-topology = org_chart(human_team)
-result = topology.execute(task)
-
-# Model designs topology
-topology = llm("emit graph for this task", task, available_agents)
-result = topology.execute()
-```
-
-Sometimes the model emits a chain (a data pipeline). Sometimes a parallel fan-out (a brainstorm). Sometimes a loop with back-edges (design → code → critique → redesign). Sometimes a hierarchy—because the task demands it, not because your framework ships it as the default.
-
-The graph is chosen from a design space you define. That is the difference between dynamic topology and chaos.
-
----
-
-## The design surface: what you still build
-
-Dynamic topology doesn't eliminate design. It moves design one level up.
-
-You still design the **agent pool**. Heterogeneous beats homogeneous: [X-MAS (2025)](https://arxiv.org/abs/2505.16997) reports +47% on AIME from mixing reasoners and chatbots instead of stacking identical models. You still design the **edge vocabulary**: what can flow between nodes, which back-edges are allowed, whether agents share state or only messages. You still design the **density default**: moderate sparsity with small-world structure—local clustering plus a few long-range shortcuts—is the strongest known inductive bias across [Shen et al.](https://arxiv.org/abs/2505.23352) and [Wang et al.](https://arxiv.org/abs/2512.18094). And you still design the **objective and constraints**: whether the solver optimizes cost, latency, quality, or consistency, and what bounds it must respect—max depth, max cost per query, safety rules.
-
-What's still open: the right task-to-objective mapping, when to regenerate the graph versus reuse a cached one, whether topology should change within a single execution, how dynamic graphs degrade under adversarial agents, and what theory governs scaling. The research is early. Treat the rules above as starting defaults, not a finished system.
-
-This is more work than hardcoding a pipeline—much more—and that schlep is where the advantage is. Everyone else is wiring graphs by hand because the alternative is harder.
-
-Compiler writers don't write machine code; they design the rules that generate it. Agent builders should do the same, and be honest about which rules we don't yet have.
-
----
-
-## Stop wiring, start compiling
-
-Static agent topologies are training wheels on a bicycle that never needed them.
-
-The best agent system is not the one with the cleanest org chart. It is the one you cannot draw, because it vanishes into the problem it solves.
-
-Stop wiring. Start compiling.
-
----
-
-*If you're building agent compilers: zguo0525@berkeley.edu · [@Zhen4good](https://x.com/Zhen4good)*
+*Rewritten December 2026, with a correction to how I described Kim et al.*

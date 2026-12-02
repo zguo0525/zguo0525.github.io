@@ -1,95 +1,29 @@
 ---
 layout: default
-title: "The $100B Monologue"
+title: "The Monologue"
 image: /assets/cards/the-100b-monologue.png
-description: "Reasoning models now spend most of the world's tokens talking to themselves. It works — but this is the vacuum-tube era of AI reasoning."
+description: "Reasoning models write out long trains of thought before they answer. That may not be the only way, and giving it up would cost something."
 date: 2026-02-08
 tags: [AI, reasoning, efficiency]
 ---
-The AI industry spends over a hundred billion dollars a year making computers talk to themselves.
+Ask a reasoning model a hard question and it may write several thousand words to itself before it gives you a paragraph. You wait for all those words, and you usually pay for them.
 
-Not to users. To themselves. The internal monologue — the "thinking" that reasoning models do before answering — is now the majority of all tokens generated on Earth. Thousands of words of self-talk that no human reads, no human asked for, and no human would pay for if they understood what was happening.
+It's worth it for hard problems, because the answers are better. But it's a strange way to think. When you recognize a friend across the street, you don't reason your way to their name in sentences. People do plenty of thinking that never turns into words. Why should a model have to write everything down?
 
-The smarter the model, the more it talks to itself. That should strike you as suspicious.
+The reason is how the models are built. Each time one produces a word, it does a fixed amount of computation. Some of what we'd call thinking happens inside that, but if a problem needs more computation than fits, the model has to spread it over several words. Writing gives it more steps. It also gives it a place to keep intermediate results, the way paper does when you multiply large numbers. The words do real work, but it isn't obvious that they have to be words.
 
----
+There are some early signs that they don't. In 2024 a group at Meta trained a model called [Coconut](https://arxiv.org/abs/2412.06769) that, in place of writing a word and reading it back, passes its internal state straight to the next step. On some logic problems that need a lot of searching, it did better than a model that reasoned in words, and used fewer steps. On grade-school math it did worse. [Another group](https://arxiv.org/abs/2502.05171) built a model of 3.5 billion parameters that repeats part of its own network as many times as a problem needs, without writing anything in between. It got better at reasoning tests as it was allowed more repetitions.
 
-Here's how we got here.
+These are small models, the tests are narrow, and the results are mixed. But they do show that writing isn't the only way to give a model more time to think.
 
-Pretraining was hitting diminishing returns. Bigger models, more data, same benchmarks. The industry needed a new story. OpenAI found one: let models think before they answer. Chain of thought. Deliberation. Self-reflection.
+Would it be worth having? The clearest case is when there's no time to write. If you ask a question out loud, a pause of fifteen seconds feels like the line has gone dead. A robot reaching for a cup that has started to fall doesn't have time for a paragraph. In these cases the choice now is between a model that answers quickly and one that thinks, and it would be good not to have to choose.
 
-It worked. On benchmarks, thinking models crushed everything. So everyone followed. A year later, every major lab ships reasoning models. The meta is clear: think harder, score higher.
+Cost is the other reason. If a model writes five thousand words to give you an answer of two hundred, you're paying for the five thousand. On an easy problem most of them may not have been needed. On a hard one they may be what got you the answer, so how much there is to save depends on the problem.
 
-But something strange is happening. Ask a reasoning model a hard question and it might generate 5,000 tokens of thinking to produce a 200-token answer. You pay for all 5,200. Only 200 were for you. The rest was the model having a conversation with itself — rehearsing, second-guessing, rephrasing, going in circles.
+There's a strong argument against all this. When a model thinks in words, we can read them. If it's planning to do something we don't want, the plan may be sitting there in English. A group of researchers from several labs [has argued](https://arxiv.org/abs/2507.11473) that this is a useful way to watch over AI systems, and one we could easily lose by accident. They say it's imperfect, since a model's written reasoning doesn't always show why it did something. But a model that thinks without words would take even that away.
 
-We built an industry around AI talking to humans. Then we discovered it mostly talks to itself.
+I don't see a complete answer to this. You could imagine translating the hidden reasoning into words, but then you'd have to trust the translation. You could use hidden reasoning only where it can't do much harm. A robot catching a cup seems all right. An agent that can move money doesn't, at least until there's some other way to see what it's thinking.
 
----
+So I still expect that models will do more of their thinking without words, because it's faster and it looks possible. But whoever does without the words will need some other way to check what the model is doing.
 
-The obvious defense: "But it makes the answers better!"
-
-Sure. But *why* does it work? Not because thinking is inherently good. Because the architecture has no other option.
-
-A transformer can only carry information forward by generating tokens. Each token updates the hidden state. No token, no state update. The model literally cannot think without speaking. The monologue is not a strategy. It's a prosthesis.
-
-Humans don't have this limitation. When you recognize a friend's face in a crowd, there's no inner monologue. When a chess grandmaster sees the right move, she doesn't narrate the search tree. Most human cognition is silent — patterns firing in neural substrate, not words forming in sequence.
-
-Language is how we *communicate* thoughts. Not how we *produce* them. The AI industry confused the two, and now spends $100 billion a year on the confusion.
-
----
-
-It gets worse. The returns are collapsing.
-
-Going from zero thinking to some thinking is transformative. Going from some to a lot is incremental. Going from a lot to a massive amount is almost nothing.
-
-This is not a scaling law. Scaling laws are the magic of deep learning — more compute, reliably better results. What we have with thinking tokens is a logarithmic curve pretending to be a power law. The industry is extrapolating a trend that's already flattening, and building infrastructure on the extrapolation.
-
-Ten thousand GPUs generating text that nobody reads. That's not the future of intelligence. That's a very expensive diary.
-
----
-
-You can see the problem most clearly at the edges.
-
-Voice assistants. If thinking takes 15 seconds, voice is broken. Nobody waits 15 seconds in a conversation. So you either give up on voice, or you give up on thinking. Today, most products give up on voice.
-
-Real-time agents. An agent that takes 30 seconds to decide its next action is not an agent. It's a committee. Reasoning models are too slow for the agentic future everyone is betting on.
-
-Embodied AI. A robot that pauses to monologue before picking up a cup is a robot that drops the cup. Physical interaction happens at the speed of physics, not the speed of text generation.
-
-The monologue is not just expensive. It's a ceiling on what AI can become.
-
----
-
-Some people think the answer is making the monologue faster. Distillation, speculative decoding, efficient attention. Make the same thinking happen in fewer milliseconds.
-
-This is like making a faster horse. You're optimizing within a paradigm that's the problem.
-
-Others think the answer is making the monologue shorter. Prune redundant reasoning steps. Stop the model when it's confident. Tax verbosity during training.
-
-Better. But still treating symptoms. You're still paying the thinking tax — just a smaller one.
-
-The real question is: **why does thinking need to happen in language at all?**
-
----
-
-It doesn't. And we already know this.
-
-A few research groups have shown that you can achieve equivalent reasoning performance in the model's hidden states — continuous vectors, not discrete tokens. No monologue. No text. Just computation happening in the space where the model actually lives.
-
-The implications are hard to overstate. If reasoning doesn't require language, then the entire infrastructure we've built around generating, storing, and billing for thinking tokens is unnecessary overhead. Not a moat. Not a feature. Overhead.
-
-We are probably living through the vacuum-tube era of AI reasoning. Everything works. Everything is expensive. And something much simpler is about to make it all obsolete.
-
----
-
-I don't know what replaces the monologue. Nobody does yet. The research is early, the results are promising, and the engineering is hard. It might take two years or ten.
-
-But I'm fairly confident about one thing: we will look back at this era and find it absurd. A hundred billion dollars a year, generating text that no one reads, in a medium the model doesn't natively think in, to solve a problem that doesn't require language.
-
-The best thinking is the thinking you never see. The best AI is the one that just *knows*.
-
-We're not there. But the monologue is not the way.
-
----
-
-*zguo0525@berkeley.edu · [@Zhen4good](https://x.com/Zhen4good)*
+*Rewritten December 2026; first published as "The $100B Monologue." The dollar figure in that title had no source, so it's gone.*

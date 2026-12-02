@@ -2,36 +2,24 @@
 layout: default
 title: "The Billionaire Mindset: Look Up, Not Around"
 image: /assets/cards/the-billionaire-mindset-helping-people-loving-what-you-do-being-different.png
-description: "Don't fall into the rat race. The only way to go up is to look up, not look around. Three principles: help people, love what you do, be different."
+description: "Comparing yourself with the people around you leads to doing what they do, slightly better. It helps more to look for a problem worth solving."
 date: 2026-01-01
 tags: [mindset, entrepreneurship, strategy]
 ---
-Most people are stuck in a rat race. They look around, see what others are doing, and try to do it slightly better—20% better, 50% better, maybe 100% better. This is a death spiral.
+If you spend your time looking at what people around you are doing, you'll tend to do the same thing and try to do it slightly better. It feels like ambition, and for a while it works. You can see exactly where you stand.
 
-The only way to go up is to look up, not look around.
+The trouble is that everyone else can see it too. Say a hundred people are trying to get a certain job, and you find out that the ones who get it have published three papers. You publish four. So does the next person. After a few years all of you are working much harder and your chances are what they were.
 
-To escape the rat race, you need three things working together: help people solve real problems, love what you do enough to become the best, and be different enough to disrupt. They're not separate principles—they're a system. Each one reinforces the others.
+It's different when you look at something that needs doing. Then the question is whether you've done it, and the other ninety-nine people mostly drop out of the picture. They may not even be working on it.
 
-## The System: How They Work Together
+How do you find something like that? One way is to look for a problem that real people have, because then you can tell if you're getting anywhere. If you fix it they'll be glad, and if you don't they'll tell you. A ranking can't do that. It tells you how you compare without telling you whether any of it mattered.
 
-**Help people** gives you direction. When you focus on solving problems others actually have, you're not looking around at what competitors are doing—you're looking up at what problems need solving.
+It helps if you enjoy the work, because hard problems take a long time, and someone who likes a thing will keep turning it over in the shower and on the bus, when a person who's doing it for the prize has stopped. Over ten years that adds up to a lot of extra thinking, and it doesn't feel like extra work.
 
-But you can't help people effectively unless you **love what you do**. When other people see it as a job but you see it as a game, you have a chance to be the best. The people who become the best aren't just talented—they're obsessed. They think about problems when they're not working because they can't help themselves.
+Those two make it likely that you'll do something different from other people, without your having to aim at it. If you're working on what you noticed and can't leave alone, you'll end up in odd places. I'd be wary of trying to be different on purpose. People who try to be different are still looking around. They're still choosing by what others do.
 
-But loving what you do and helping people aren't enough if you're just doing what everyone else is doing slightly better. That's still the rat race. You need to **be different**—fundamentally different. You can't win by being 20% or 50% better. You need to be 10x better to disrupt. The world is winner-takes-all. Being mediocre at anything is a risk.
+In the end it matters a lot to be different. If your product is twenty percent better than the one people already use, most of them won't bother to switch. If it does something they couldn't do before, they will. And each person you help makes it easier to find the next, so the gap can grow faster than you'd expect from the first year.
 
-Here's how they reinforce each other: when you help people solve real problems, you're more likely to find something you love. When you love what you do, you're more likely to find the edge that makes you different. When you're different enough to disrupt, you're more likely to help people in ways others can't.
+Looking around isn't always a mistake. When you're learning, it's the best thing you can do. If you want to write well, you should see how good writers do it. But that's a way to learn how to do something. It won't tell you what to do.
 
-## The Exponential Curve: Breaking the Glass Ceiling
-
-When all three work together, something happens: the exponential curve. The more energy you put in, the more it comes back to help you. And the more you put in, the more it accelerates.
-
-Early on, progress feels slow. But if you've found the right problem, the right passion, and the right differentiation, the curve accelerates. The gap between you and everyone else widens.
-
-This is how you break the glass ceiling. You see the bigger picture. You aim for the top, not the middle. Put in the energy. Watch the exponential curve work for you.
-
----
-
-*If you're building something or navigating your own path, I'm always open to conversations: [zguo0525@berkeley.edu](mailto:zguo0525@berkeley.edu).*
-
-Liked this? Follow on X: [@Zhen4good](https://x.com/Zhen4good). Collaborations/advising: [zguo0525@berkeley.edu](mailto:zguo0525@berkeley.edu) • [LinkedIn](https://www.linkedin.com/in/gavin-guo-b764b6b4/)
+*Rewritten December 2026.*
